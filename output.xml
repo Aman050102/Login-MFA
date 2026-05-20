@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on darwin)" generated="2026-05-20T14:55:47.272326" rpa="false" schemaversion="5">
+<suite id="s1" name="Valid Login" source="/Users/mac/Documents/GitHub/Login-MFA/login_tests/valid_login.robot">
+<test id="s1-t1" name="Valid Login Scenario" line="5">
+<kw name="Open Browser To Login Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:55:47.733517" level="INFO">Opening browser 'chrome' to base url 'https://reg.up.ac.th/'.</msg>
+<arg>${WELCOME URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T14:55:47.733278" elapsed="9.570003"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T14:55:57.318040" elapsed="0.453811"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-20T14:55:57.772386" elapsed="0.016232"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:55:57.789717" level="INFO">Clicking button 'xpath:/html/body/header/div[1]/div[2]/div[3]/div/button'.</msg>
+<arg>xpath:/html/body/header/div[1]/div[2]/div[3]/div/button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T14:55:57.788820" elapsed="0.242523"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-20T14:56:01.038838" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-20T14:55:58.032201" elapsed="3.007845"/>
+</kw>
+<status status="PASS" start="2026-05-20T14:55:47.732620" elapsed="13.308148"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://*[@id="current"]/div/div[2]/a</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T14:56:01.042928" elapsed="0.029367"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:01.072822" level="INFO">Clicking element 'xpath://*[@id="current"]/div/div[2]/a'.</msg>
+<arg>xpath://*[@id="current"]/div/div[2]/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T14:56:01.072527" elapsed="1.602997"/>
+</kw>
+<status status="PASS" start="2026-05-20T14:56:01.042143" elapsed="1.633501"/>
+</kw>
+<kw name="Input Username" owner="resource">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:i0116</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T14:56:02.676180" elapsed="1.926646"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id:i0116</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-20T14:56:04.603254" elapsed="0.020658"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:04.624423" level="INFO">Typing text '67023086@up.ac.th' into text field 'id:i0116'.</msg>
+<arg>id:i0116</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T14:56:04.624120" elapsed="0.200595"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:04.825540" level="INFO">Clicking button 'id:idSIButton9'.</msg>
+<arg>id:idSIButton9</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T14:56:04.825084" elapsed="0.076704"/>
+</kw>
+<arg>${VALID USER}</arg>
+<status status="PASS" start="2026-05-20T14:56:02.675907" elapsed="2.226048"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:i0118</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T14:56:04.902904" elapsed="0.886127"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id:i0118</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-20T14:56:05.789199" elapsed="0.010491"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:05.800058" level="INFO">Typing text 'Aman0945785806*' into text field 'id:i0118'.</msg>
+<arg>id:i0118</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T14:56:05.799831" elapsed="0.039025"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-20T14:56:06.841981" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-20T14:56:05.839299" elapsed="1.002975"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:06.843562" level="INFO">Executing JavaScript:
+document.querySelector('#idSIButton9').click()
+Without any arguments.</msg>
+<arg>document.querySelector('#idSIButton9').click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-05-20T14:56:06.842903" elapsed="0.431274"/>
+</kw>
+<arg>${VALID PASSWORD}</arg>
+<status status="PASS" start="2026-05-20T14:56:04.902399" elapsed="2.371969"/>
+</kw>
+<kw name="Submit Email" owner="resource">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-20T14:56:10.277838" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-20T14:56:07.276298" elapsed="3.001829"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>อนุมัติ</arg>
+<arg>timeout=20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-20T14:56:10.278628" elapsed="0.020440"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-05-20T14:56:10.300522" level="INFO">Executing JavaScript:
+document.querySelector('#idSIButton9').click()
+Without any arguments.</msg>
+<arg>document.querySelector('#idSIButton9').click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-05-20T14:56:10.300365" elapsed="0.003440"/>
+</kw>
+<arg>Execute Javascript</arg>
+<arg>document.querySelector('#idSIButton9').click()</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-05-20T14:56:10.299300" elapsed="0.004582"/>
+</kw>
+<kw name="Pause Execution" owner="Dialogs">
+<arg>กรุณายืนยันตัวตนในมือถือ (MFA) ให้เรียบร้อยแล้วกด OK</arg>
+<doc>Pauses execution until user clicks ``Ok`` button.</doc>
+<status status="PASS" start="2026-05-20T14:56:10.304030" elapsed="15.248860"/>
+</kw>
+<status status="PASS" start="2026-05-20T14:56:07.275081" elapsed="18.282652"/>
+</kw>
+<kw name="Welcome Page Should Be Open" owner="resource">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${WELCOME URL}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-20T14:56:25.563596" elapsed="9.765643"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-20T14:56:36.345873" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-20T14:56:35.337923" elapsed="1.008281"/>
+</kw>
+<status status="PASS" start="2026-05-20T14:56:25.561238" elapsed="10.785395"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-20T14:56:36.349974" elapsed="0.209265"/>
+</kw>
+<status status="PASS" start="2026-05-20T14:55:47.732037" elapsed="48.827650"/>
+</test>
+<status status="PASS" start="2026-05-20T14:55:47.273857" elapsed="49.291032"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Valid Login" id="s1" pass="1" fail="0" skip="0">Valid Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
